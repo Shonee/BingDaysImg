@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**跨越时光的桥梁** (2026-11-28)
+**掠过海面** (2026-11-29)
 
-![跨越时光的桥梁](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg)
+![掠过海面](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg)
 
-捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)
+俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
 
-## 2026-11 月壁纸 (28 张)
+## 2026-11 月壁纸 (29 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-11-29 | 掠过海面 | [下载](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg) |
 | 2026-11-28 | 跨越时光的桥梁 | [下载](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg) |
 | 2026-11-27 | 灰金交织的峡谷 | [下载](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg) |
 | 2026-11-26 | 彩虹落下的地方 | [下载](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg) |
