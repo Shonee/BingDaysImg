@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**掠过海面** (2026-11-29)
+**滑移中的斯凯岛** (2026-11-30)
 
-![掠过海面](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg)
+![滑移中的斯凯岛](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg)
 
-俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)
+奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
 
-## 2026-11 月壁纸 (29 张)
+## 2026-11 月壁纸 (30 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-11-30 | 滑移中的斯凯岛 | [下载](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg) |
 | 2026-11-29 | 掠过海面 | [下载](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg) |
 | 2026-11-28 | 跨越时光的桥梁 | [下载](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg) |
 | 2026-11-27 | 灰金交织的峡谷 | [下载](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg) |
