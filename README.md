@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**帝企鹅的家园** (2026-12-01)
+**瓦莱塔的黎明** (2026-12-02)
 
-![帝企鹅的家园](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg)
+![瓦莱塔的黎明](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg)
 
-帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)
+瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg)
 
-## 2026-12 月壁纸 (1 张)
+## 2026-12 月壁纸 (2 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-02 | 瓦莱塔的黎明 | [下载](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg) |
 | 2026-12-01 | 帝企鹅的家园 | [下载](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg) |
 
 ## 历史归档
