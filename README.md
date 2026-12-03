@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**瓦莱塔的黎明** (2026-12-02)
+**让野外的斑点身影长存** (2026-12-04)
 
-![瓦莱塔的黎明](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg)
+![让野外的斑点身影长存](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg)
 
-瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)
+雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg)
 
-## 2026-12 月壁纸 (2 张)
+## 2026-12 月壁纸 (3 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-04 | 让野外的斑点身影长存 | [下载](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg) |
 | 2026-12-02 | 瓦莱塔的黎明 | [下载](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg) |
 | 2026-12-01 | 帝企鹅的家园 | [下载](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg) |
 
