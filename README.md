@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**水岸边的生命** (2026-12-05)
+**童话般的全景** (2026-12-06)
 
-![水岸边的生命](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg)
+![童话般的全景](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg)
 
-鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
+俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
 
-## 2026-12 月壁纸 (4 张)
+## 2026-12 月壁纸 (5 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-06 | 童话般的全景 | [下载](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg) |
 | 2026-12-05 | 水岸边的生命 | [下载](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg) |
 | 2026-12-04 | 让野外的斑点身影长存 | [下载](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg) |
 | 2026-12-02 | 瓦莱塔的黎明 | [下载](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg) |
