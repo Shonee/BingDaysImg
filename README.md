@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**北极光之舞** (2026-12-08)
+**历史的金色光芒** (2026-12-09)
 
-![北极光之舞](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg)
+![历史的金色光芒](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg)
 
-北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
+阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg)
 
-## 2026-12 月壁纸 (7 张)
+## 2026-12 月壁纸 (8 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-09 | 历史的金色光芒 | [下载](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg) |
 | 2026-12-08 | 北极光之舞 | [下载](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg) |
 | 2026-12-07 | 冬日的静谧雪境 | [下载](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg) |
 | 2026-12-06 | 童话般的全景 | [下载](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg) |
