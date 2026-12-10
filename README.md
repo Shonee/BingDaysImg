@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**历史的金色光芒** (2026-12-09)
+**荒野的呼吸** (2026-12-10)
 
-![历史的金色光芒](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg)
+![荒野的呼吸](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg)
 
-阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)
+黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg)
 
-## 2026-12 月壁纸 (8 张)
+## 2026-12 月壁纸 (9 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-10 | 荒野的呼吸 | [下载](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg) |
 | 2026-12-09 | 历史的金色光芒 | [下载](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg) |
 | 2026-12-08 | 北极光之舞 | [下载](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg) |
 | 2026-12-07 | 冬日的静谧雪境 | [下载](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg) |
