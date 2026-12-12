@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**礼赞大自然的巨人** (2026-12-11)
+**礼赞节日宠儿** (2026-12-12)
 
-![礼赞大自然的巨人](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg)
+![礼赞节日宠儿](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg)
 
-喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
+一品红植株 (© egiadone/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
 
-## 2026-12 月壁纸 (10 张)
+## 2026-12 月壁纸 (11 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-12 | 礼赞节日宠儿 | [下载](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) |
 | 2026-12-11 | 礼赞大自然的巨人 | [下载](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg) |
 | 2026-12-10 | 荒野的呼吸 | [下载](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg) |
 | 2026-12-09 | 历史的金色光芒 | [下载](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg) |
