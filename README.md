@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**身形虽小，强健坚韧** (2026-12-13)
+**观鸟爱好者，集合！** (2026-12-14)
 
-![身形虽小，强健坚韧](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg)
+![观鸟爱好者，集合！](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg)
 
-夕阳下的冰岛马 (© Jude Limage/Getty Images)
+暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)
 
-## 2026-12 月壁纸 (12 张)
+## 2026-12 月壁纸 (13 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-14 | 观鸟爱好者，集合！ | [下载](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg) |
 | 2026-12-13 | 身形虽小，强健坚韧 | [下载](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg) |
 | 2026-12-12 | 礼赞节日宠儿 | [下载](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) |
 | 2026-12-11 | 礼赞大自然的巨人 | [下载](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg) |
