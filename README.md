@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**白雪与山辉** (2026-12-16)
+**沿途皆是风景** (2026-12-17)
 
-![白雪与山辉](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg)
+![沿途皆是风景](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg)
 
-日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)
+第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg)
 
-## 2026-12 月壁纸 (15 张)
+## 2026-12 月壁纸 (16 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-17 | 沿途皆是风景 | [下载](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) |
 | 2026-12-16 | 白雪与山辉 | [下载](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) |
 | 2026-12-15 | 黑森林中的璀璨灯火 | [下载](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg) |
 | 2026-12-14 | 观鸟爱好者，集合！ | [下载](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg) |
