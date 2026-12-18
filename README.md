@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**灵感闪耀的光芒** (2026-12-18)
+**黑白相映的冬天** (2026-12-19)
 
-![灵感闪耀的光芒](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg)
+![黑白相映的冬天](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg)
 
-韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
+两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg)
 
-## 2026-12 月壁纸 (17 张)
+## 2026-12 月壁纸 (18 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-19 | 黑白相映的冬天 | [下载](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg) |
 | 2026-12-18 | 灵感闪耀的光芒 | [下载](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg) |
 | 2026-12-17 | 沿途皆是风景 | [下载](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) |
 | 2026-12-16 | 白雪与山辉 | [下载](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) |
