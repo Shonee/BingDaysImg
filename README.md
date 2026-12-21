@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**班夫的美景** (2026-12-21)
+**最长之夜的金色光芒** (2026-12-22)
 
-![班夫的美景](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg)
+![最长之夜的金色光芒](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg)
 
-梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
 
-## 2026-12 月壁纸 (20 张)
+## 2026-12 月壁纸 (21 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-22 | 最长之夜的金色光芒 | [下载](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg) |
 | 2026-12-21 | 班夫的美景 | [下载](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg) |
 | 2026-12-20 | 温暖极夜 | [下载](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg) |
 | 2026-12-19 | 黑白相映的冬天 | [下载](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg) |
