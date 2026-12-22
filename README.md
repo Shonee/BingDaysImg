@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**最长之夜的金色光芒** (2026-12-22)
+**披上璀璨灯饰** (2026-12-23)
 
-![最长之夜的金色光芒](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg)
+![披上璀璨灯饰](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg)
 
-七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
+穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg)
 
-## 2026-12 月壁纸 (21 张)
+## 2026-12 月壁纸 (22 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-23 | 披上璀璨灯饰 | [下载](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg) |
 | 2026-12-22 | 最长之夜的金色光芒 | [下载](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg) |
 | 2026-12-21 | 班夫的美景 | [下载](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg) |
 | 2026-12-20 | 温暖极夜 | [下载](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg) |
