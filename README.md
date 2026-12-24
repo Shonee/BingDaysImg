@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**圣诞节前夜** (2026-12-24)
+**节日快乐！** (2026-12-25)
 
-![圣诞节前夜](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg)
+![节日快乐！](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg)
 
-圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
+冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
 
-## 2026-12 月壁纸 (23 张)
+## 2026-12 月壁纸 (24 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-25 | 节日快乐！ | [下载](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) |
 | 2026-12-24 | 圣诞节前夜 | [下载](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg) |
 | 2026-12-23 | 披上璀璨灯饰 | [下载](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg) |
 | 2026-12-22 | 最长之夜的金色光芒 | [下载](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg) |
