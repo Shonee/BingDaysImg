@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**节日快乐！** (2026-12-25)
+**去户外透透气** (2026-12-26)
 
-![节日快乐！](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg)
+![去户外透透气](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg)
 
-冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
+峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
 
-## 2026-12 月壁纸 (24 张)
+## 2026-12 月壁纸 (25 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-26 | 去户外透透气 | [下载](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg) |
 | 2026-12-25 | 节日快乐！ | [下载](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) |
 | 2026-12-24 | 圣诞节前夜 | [下载](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg) |
 | 2026-12-23 | 披上璀璨灯饰 | [下载](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg) |
