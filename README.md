@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**去户外透透气** (2026-12-26)
+**冰山诞生的地方** (2026-12-27)
 
-![去户外透透气](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg)
+![冰山诞生的地方](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg)
 
-峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)
+北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
 
-## 2026-12 月壁纸 (25 张)
+## 2026-12 月壁纸 (26 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-27 | 冰山诞生的地方 | [下载](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg) |
 | 2026-12-26 | 去户外透透气 | [下载](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg) |
 | 2026-12-25 | 节日快乐！ | [下载](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) |
 | 2026-12-24 | 圣诞节前夜 | [下载](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg) |
