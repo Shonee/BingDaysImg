@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**冰山诞生的地方** (2026-12-27)
+**砂岩上的雕刻** (2026-12-28)
 
-![冰山诞生的地方](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg)
+![砂岩上的雕刻](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg)
 
-北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
+萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg)
 
-## 2026-12 月壁纸 (26 张)
+## 2026-12 月壁纸 (27 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-28 | 砂岩上的雕刻 | [下载](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) |
 | 2026-12-27 | 冰山诞生的地方 | [下载](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg) |
 | 2026-12-26 | 去户外透透气 | [下载](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg) |
 | 2026-12-25 | 节日快乐！ | [下载](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) |
