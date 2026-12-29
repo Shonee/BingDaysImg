@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**初尝巧克力山** (2026-12-29)
+**云端堡垒** (2026-12-30)
 
-![初尝巧克力山](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg)
+![云端堡垒](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg)
 
-巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
+卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
 
-## 2026-12 月壁纸 (28 张)
+## 2026-12 月壁纸 (29 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-30 | 云端堡垒 | [下载](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) |
 | 2026-12-29 | 初尝巧克力山 | [下载](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg) |
 | 2026-12-28 | 砂岩上的雕刻 | [下载](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) |
 | 2026-12-27 | 冰山诞生的地方 | [下载](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg) |
