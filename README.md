@@ -2,18 +2,19 @@
 
 ## 今日壁纸
 
-**云端堡垒** (2026-12-30)
+**再见，2026！** (2026-12-31)
 
-![云端堡垒](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg)
+![再见，2026！](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg)
 
-卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
+跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
 
-## 2026-12 月壁纸 (29 张)
+## 2026-12 月壁纸 (30 张)
 
 | 日期 | 标题 | 4K 下载 |
 |------|------|--------|
+| 2026-12-31 | 再见，2026！ | [下载](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg) |
 | 2026-12-30 | 云端堡垒 | [下载](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) |
 | 2026-12-29 | 初尝巧克力山 | [下载](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg) |
 | 2026-12-28 | 砂岩上的雕刻 | [下载](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) |
