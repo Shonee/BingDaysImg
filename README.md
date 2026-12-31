@@ -2,13 +2,13 @@
 
 ## 今日壁纸
 
-**再见，2026！** (2026-12-31)
+**新年小憩** (2027-01-01)
 
-![再见，2026！](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg)
+![新年小憩](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg)
 
-跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
 
-🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
+🔗 [下载 4K 高清版本](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)
 
 ## 2026-12 月壁纸 (30 张)
 
@@ -47,7 +47,7 @@
 
 ## 历史归档
 
-[2026-12](./archives/2026-12.html) · [2026-11](./archives/2026-11.html) · [2026-10](./archives/2026-10.html) · [2026-09](./archives/2026-09.html) · [2026-08](./archives/2026-08.html) · [2026-07](./archives/2026-07.html)
+[2027-01](./archives/2027-01.html) · [2026-12](./archives/2026-12.html) · [2026-11](./archives/2026-11.html) · [2026-10](./archives/2026-10.html) · [2026-09](./archives/2026-09.html) · [2026-08](./archives/2026-08.html) · [2026-07](./archives/2026-07.html)
 
 ## 关于
 
