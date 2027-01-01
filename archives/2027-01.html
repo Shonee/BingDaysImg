@@ -42,8 +42,11 @@ a{color:#a1a1aa;text-decoration:none}a:hover{color:#fafafa}
 <div class="nav"><a href="../index.html">&larr; 返回首页</a></div>
 <div class="section">
 <h1>2027-01 必应壁纸</h1>
-<span class="count">1 张壁纸</span>
+<span class="count">2 张壁纸</span>
 <div class="grid"><div class="card" onclick="openLightbox(0)">
+<img src="https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg" alt="群峰挺立，湖光映照" loading="lazy">
+<div class="overlay"><span class="card-title">群峰挺立，湖光映照</span>
+<span class="card-date">2027-01-02</span></div></div><div class="card" onclick="openLightbox(1)">
 <img src="https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg" alt="新年小憩" loading="lazy">
 <div class="overlay"><span class="card-title">新年小憩</span>
 <span class="card-date">2027-01-01</span></div></div></div>
@@ -57,7 +60,7 @@ a{color:#a1a1aa;text-decoration:none}a:hover{color:#fafafa}
 <div class="lb-info"><div class="lb-title" id="lb-title"></div><div class="lb-meta" id="lb-meta"></div></div>
 </div>
 <script>
-const items=[{"url": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg", "title": "新年小憩", "date": "2027-01-01", "cr": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)"}];
+const items=[{"url": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg", "title": "群峰挺立，湖光映照", "date": "2027-01-02", "cr": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)"}, {"url": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg", "title": "新年小憩", "date": "2027-01-01", "cr": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)"}];
 let currentIndex=0;
 function openLightbox(i){currentIndex=i;const w=items[i];document.getElementById('lb-img').src=w.url;document.getElementById('lb-title').textContent=w.title;document.getElementById('lb-meta').textContent=w.date+' · '+w.cr;document.getElementById('lb-download').href=w.url;document.getElementById('lightbox').classList.add('active');document.body.style.overflow='hidden';}
 function navigate(d){currentIndex=(currentIndex+d+items.length)%items.length;const w=items[currentIndex];document.getElementById('lb-img').src=w.url;document.getElementById('lb-title').textContent=w.title;document.getElementById('lb-meta').textContent=w.date+' · '+w.cr;document.getElementById('lb-download').href=w.url;}
